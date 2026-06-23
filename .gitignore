@@ -1,0 +1,21 @@
+# MicroPython
+*.pyc
+__pycache__/
+*.mpy
+
+# IDE / Editor
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# mpremote / serial
+*.log
+
+# Micropico extension
+.micropico
